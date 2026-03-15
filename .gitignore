@@ -1,0 +1,27 @@
+# Ambiente virtual
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Relatórios gerados
+exports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Variáveis de ambiente
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Windows
+Thumbs.db
+desktop.ini

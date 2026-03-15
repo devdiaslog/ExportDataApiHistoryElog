@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:/Projects/python/ExportDataApiHistoryElog/venv/Scripts/pip install -r C:/Projects/python/ExportDataApiHistoryElog/requirements.txt)",
+      "Bash(C:/Projects/python/ExportDataApiHistoryElog/venv/Scripts/python.exe -m ensurepip --upgrade)",
+      "Bash(C:/Projects/python/ExportDataApiHistoryElog/venv/Scripts/python.exe -m pip install -r C:/Projects/python/ExportDataApiHistoryElog/requirements.txt)",
+      "Bash(where python)",
+      "Bash(python -m venv C:/Projects/python/ExportDataApiHistoryElog/venv --upgrade-deps)",
+      "Bash(C:/Projects/python/ExportDataApiHistoryElog/venv/Scripts/python.exe -m pip install pyinstaller)",
+      "Bash(venv/Scripts/pyinstaller.exe --onefile --console --name \"ExportadorElog\" --add-data \"config.py;.\" main.py)"
+    ]
+  }
+}
